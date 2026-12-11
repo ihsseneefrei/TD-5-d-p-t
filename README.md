@@ -1,3 +1,5 @@
+PARTI 3
+
 Étudiant 1 — register.c (Créer un compte)
 
 #include <stdio.h>

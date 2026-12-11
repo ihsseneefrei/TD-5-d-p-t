@@ -2,11 +2,14 @@ PARTI 3
 
 Étudiant 1 — register.c (Créer un compte)
 
-#include <stdio.h>
-int main() {
-    char email[50];
-    char password[50];
 
+    #include <stdio.h>
+    int main() {
+
+    char email[50];
+   
+    char password[50];
+    
     printf("Creation de compte\n");
 
     printf("Email : ");
@@ -24,8 +27,9 @@ int main() {
 
 Étudiant 2 — login.c (Se connecter)
 
-#include <stdio.h>
-int main() {
+    #include <stdio.h>
+    int main() {
+    
     char email[50];
     char password[50];
 
@@ -46,8 +50,8 @@ int main() {
 
 Étudiant 3 — event.c (Créer un événement)
 
-#include <stdio.h>
-int main() {
+    #include <stdio.h>
+    int main() {
     char titre[50];
     char date[20];
     char lieu[50];

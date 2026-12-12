@@ -22,6 +22,3 @@ Permettre aux étudiants de créer un compte et de se connecter à CampusConnect
 - Langage C
 - Git et GitHub pour la gestion du code et le travail collaboratif.
 - Jira pour le suivi des tâches et du sprint.
-
-## Dépôt GitHub
-https://github.com/ihsseneefrei/TD-5-d-p-t
